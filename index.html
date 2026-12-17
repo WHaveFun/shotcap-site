@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShotCap — Screenshot, Annotation, OCR &amp; Screen Recording for macOS</title>
+  <meta name="description" content="ShotCap is a native macOS 15+ screenshot, annotation, Live Text OCR, desktop pin, scrolling capture, and screen recording studio built for speed and privacy.">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("shotcap_site_lang"); } catch (e) {}
+      var nav = (navigator.language || "").toLowerCase();
+      var lang = q === "zh" || q === "zh-Hans" ? "zh-Hans"
+        : q === "en" ? "en"
+        : saved === "zh-Hans" || saved === "en" ? saved
+        : (nav.indexOf("zh") === 0 ? "zh-Hans" : "en");
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShotCap</span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <a class="active" href="index.html">
+            <span data-lang="en">Overview</span>
+            <span data-lang="zh">概览</span>
+          </a>
+          <a href="support.html">
+            <span data-lang="en">Support</span>
+            <span data-lang="zh">技术支持</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang="en">Privacy</span>
+            <span data-lang="zh">隐私政策</span>
+          </a>
+        </div>
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch Language">
+          <span data-lang="en">中文</span>
+          <span data-lang="zh">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">
+        <span data-lang="en">Native macOS 15.0+ · 100% On-Device</span>
+        <span data-lang="zh">原生 macOS 15.0+ · 全流程本地离线</span>
+      </div>
+      <h1>
+        <span data-lang="en">Capture, Annotate, OCR &amp; Record on macOS</span>
+        <span data-lang="zh">专为 macOS 打造的极速截图、标注、OCR 与录屏工具</span>
+      </h1>
+      <p class="lead" data-lang="en">
+        ShotCap brings together precision area capture, instant annotation, in-place Apple Live Text OCR &amp; translation, floating desktop pins, scrolling capture, and screen/GIF/Live Photo recording—all processed locally on your Mac.
+      </p>
+      <p class="lead" data-lang="zh">
+        ShotCap 将精准区域截图、即时标注、原地 Live Text 文字识别与翻译、桌面悬浮贴图、滚动长截图以及录屏 / GIF / Live Photo / 独立录音整合为一，全部在本地完成，不上传任何隐私数据。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="support.html">
+          <span data-lang="en">Get Support &amp; FAQ</span>
+          <span data-lang="zh">使用帮助与常见问题</span>
+        </a>
+        <a class="btn" href="privacy.html">
+          <span data-lang="en">Read Privacy Policy</span>
+          <span data-lang="zh">查看隐私政策</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Core Features">
+      <article class="card">
+        <h3>
+          <span data-lang="en">Precision Capture &amp; Annotation</span>
+          <span data-lang="zh">精准截屏与选区即标</span>
+        </h3>
+        <p data-lang="en">1px loupe fine-tuning, multi-window composite, arrows, step counters, pixelate/blur, spotlight, keys 1–9 tool switching, and device mockups.</p>
+        <p data-lang="zh">支持 1px 像素微调与放大镜、多窗口合成、箭头、序号、马赛克、聚光灯、数字键 1–9 瞬切工具与带壳 Mockup 导出。</p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">In-Place Live Text OCR &amp; QR</span>
+          <span data-lang="zh">原地 Live Text 识字与翻译</span>
+        </h3>
+        <p data-lang="en">Recognize and select text directly over the captured region, detect QR codes automatically, and translate text offline with Apple Vision &amp; Translation.</p>
+        <p data-lang="zh">基于 Apple Vision 在原画面直接高亮划选复制文字，自动优先提示二维码链接，并支持本地划区翻译。</p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Floating Desktop Pins &amp; History</span>
+          <span data-lang="zh">桌面贴图悬浮窗与历史库</span>
+        </h3>
+        <p data-lang="en">Pin screenshots, clipboard images, or text cards across Spaces with scroll-wheel opacity, click-through lock, and categorized history search.</p>
+        <p data-lang="zh">支持跨桌面置顶悬浮、滚轮调透明度、点击穿透锁定、二次标注，以及按截图/视频/GIF/Live Photo/贴图分类管理。</p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Scrolling Capture</span>
+          <span data-lang="zh">智能滚动长截图</span>
+        </h3>
+        <p data-lang="en">Stitch long webpages, chats, and documents effortlessly with manual or automatic scrolling and smart fixed-header handling.</p>
+        <p data-lang="zh">支持手动与自动滚动拼接，优化固定顶栏检测，轻松截取完整网页、聊天记录与长文档。</p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Video, GIF, Live Photo &amp; Audio</span>
+          <span data-lang="zh">录屏、GIF、Live Photo 与录音</span>
+        </h3>
+        <p data-lang="en">Record regions or windows to MP4, MOV, GIF, or Live Photos with keystroke highlights, plus a standalone M4A/WAV audio recorder.</p>
+        <p data-lang="zh">区域与窗口录制导出 MP4 / MOV / GIF 与 Live Photo，内置按键高亮和视频裁剪，另附双轨系统内录录音器（M4A / WAV）。</p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Privacy by Design · 11 Languages</span>
+          <span data-lang="zh">本地隐私优先 · 11 种语言</span>
+        </h3>
+        <p data-lang="en">No account required, no tracking SDKs, zero cloud uploads by default, plus built-in color picker, screen ruler, and 11 UI languages.</p>
+        <p data-lang="zh">无需账号登录，无第三方统计追踪，内置取色器与屏幕标尺，完整适配简繁中文、英、日、韩等 11 种界面语言。</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright &copy; 2026 ShotCap. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("lang-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var next = document.documentElement.lang === "zh-Hans" ? "en" : "zh-Hans";
+        document.documentElement.lang = next;
+        try { localStorage.setItem("shotcap_site_lang", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>

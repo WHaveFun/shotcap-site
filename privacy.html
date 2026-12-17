@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ShotCap</title>
+  <meta name="description" content="Privacy Policy for ShotCap for macOS: on-device processing, zero developer data collection, and clear permission disclosures.">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("shotcap_site_lang"); } catch (e) {}
+      var nav = (navigator.language || "").toLowerCase();
+      var lang = q === "zh" || q === "zh-Hans" ? "zh-Hans"
+        : q === "en" ? "en"
+        : saved === "zh-Hans" || saved === "en" ? saved
+        : (nav.indexOf("zh") === 0 ? "zh-Hans" : "en");
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShotCap</span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <a href="index.html">
+            <span data-lang="en">Overview</span>
+            <span data-lang="zh">概览</span>
+          </a>
+          <a href="support.html">
+            <span data-lang="en">Support</span>
+            <span data-lang="zh">技术支持</span>
+          </a>
+          <a class="active" href="privacy.html">
+            <span data-lang="en">Privacy</span>
+            <span data-lang="zh">隐私政策</span>
+          </a>
+        </div>
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch Language">
+          <span data-lang="en">中文</span>
+          <span data-lang="zh">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">
+        <span data-lang="en">App Store Privacy: Data Not Collected</span>
+        <span data-lang="zh">App Store 隐私声明：不收集用户数据</span>
+      </div>
+      <h1>
+        <span data-lang="en">Privacy Policy</span>
+        <span data-lang="zh">ShotCap 隐私政策</span>
+      </h1>
+      <p class="lead" data-lang="en">
+        ShotCap is built for local-first productivity on macOS. Your screenshots, annotations, OCR text, screen recordings, and audio files stay on your Mac.
+      </p>
+      <p class="lead" data-lang="zh">
+        ShotCap 坚持本地优先的隐私设计理念。您的截图、标注内容、OCR 识别文本、录屏视频与录音文件均保留在您自己的 Mac 上。
+      </p>
+      <p class="meta">
+        <span data-lang="en">Effective Date: December 17, 2026</span>
+        <span data-lang="zh">生效日期：2026 年 12 月 17 日</span>
+      </p>
+    </section>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">1. Information We Do Not Collect</span>
+        <span data-lang="zh">1. 我们不收集任何个人数据</span>
+      </h2>
+      <p data-lang="en">
+        ShotCap does not require user registration or login, and the developer does not collect, store, sell, or share any personal information, screenshots, recordings, OCR text, clipboard data, usage analytics, crash telemetry, or advertising identifiers.
+      </p>
+      <p data-lang="zh">
+        ShotCap 无需注册或登录账号。开发者不会收集、存储、出售或向任何第三方共享您的个人信息、截图内容、录屏视频、OCR 文本、剪贴板数据、使用分析、崩溃遥测或广告标识符。
+      </p>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">2. On-Device Processing</span>
+        <span data-lang="zh">2. 全流程本地设备端处理</span>
+      </h2>
+      <ul data-lang="en">
+        <li><strong>Screenshots &amp; Annotations:</strong> Area, window, fullscreen, scrolling capture, color picking, and markup rendering run completely locally using native macOS frameworks.</li>
+        <li><strong>OCR &amp; QR Detection:</strong> Text recognition and QR code detection run offline on your Mac via Apple Vision and VisionKit.</li>
+        <li><strong>Screen, GIF, Live Photo &amp; Audio Recording:</strong> Video encoding, Live Photo packaging, keystroke HUD rendering, and system/microphone audio mixing are performed locally via ScreenCaptureKit and AVFoundation.</li>
+        <li><strong>On-Device Translation &amp; Captions:</strong> Built-in Apple Translation and speech transcription run locally on supported macOS configurations.</li>
+      </ul>
+      <ul data-lang="zh">
+        <li><strong>截图与标注：</strong>区域截图、窗口截图、全屏截图、滚动长截图、取色与标注渲染全部使用 macOS 原生框架在本地完成。</li>
+        <li><strong>OCR 与二维码识别：</strong>文字识别与二维码检测通过 Apple Vision 与 VisionKit 在本机离线运行。</li>
+        <li><strong>录屏、GIF、Live Photo 与录音：</strong>视频编码、Live Photo 生成、按键高亮显示以及系统音频/麦克风混音均通过 ScreenCaptureKit 与 AVFoundation 在本地处理。</li>
+        <li><strong>本地翻译与字幕听写：</strong>内置 Apple Translation 翻译与录音字幕转录均在支持的 macOS 设备本地执行。</li>
+      </ul>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">3. macOS System Permissions</span>
+        <span data-lang="zh">3. 系统权限说明</span>
+      </h2>
+      <p data-lang="en">
+        ShotCap operates inside the macOS App Sandbox and only requests permissions needed for the specific features you choose to use:
+      </p>
+      <p data-lang="zh">
+        ShotCap 运行于 macOS 应用沙盒（App Sandbox）内，仅在您使用对应功能时请求以下系统权限：
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>
+                <span data-lang="en">Permission</span>
+                <span data-lang="zh">权限名称</span>
+              </th>
+              <th>
+                <span data-lang="en">Requirement</span>
+                <span data-lang="zh">是否必需</span>
+              </th>
+              <th>
+                <span data-lang="en">Purpose</span>
+                <span data-lang="zh">用途说明</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span data-lang="en">Screen &amp; System Audio Recording</span>
+                <span data-lang="zh">屏幕录制与系统音频</span>
+              </td>
+              <td>
+                <span class="badge" data-lang="en">Core</span>
+                <span class="badge" data-lang="zh">核心</span>
+              </td>
+              <td>
+                <span data-lang="en">Captures screenshots, scrolling pages, OCR regions, screen colors, video/GIF/Live Photo recordings, and system audio.</span>
+                <span data-lang="zh">用于区域/窗口/长截图、OCR 取字、屏幕取色，以及录屏、GIF、Live Photo 与系统声音内录。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">Microphone</span>
+                <span data-lang="zh">麦克风</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Optional</span>
+                <span class="badge badge-muted" data-lang="zh">可选</span>
+              </td>
+              <td>
+                <span data-lang="en">Records your voice only when microphone input is explicitly enabled in screen recording or the audio recorder.</span>
+                <span data-lang="zh">仅当您在录屏或独立录音器中主动开启麦克风时录制人声。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">Camera</span>
+                <span data-lang="zh">摄像头</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Optional</span>
+                <span class="badge badge-muted" data-lang="zh">可选</span>
+              </td>
+              <td>
+                <span data-lang="en">Adds an optional camera overlay (including Continuity Camera) during screen recordings.</span>
+                <span data-lang="zh">仅在您开启录屏画中画人像叠加（含连续互通相机）时使用。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">Photos Library (Add Only)</span>
+                <span data-lang="zh">照片图库（仅添加）</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Optional</span>
+                <span class="badge badge-muted" data-lang="zh">可选</span>
+              </td>
+              <td>
+                <span data-lang="en">Saves captured Live Photos into your Apple Photos library when you request export; never reads existing photos.</span>
+                <span data-lang="zh">仅用于将您导出的 Live Photo 保存到「照片」图库，不会读取已有照片。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">Speech Recognition</span>
+                <span data-lang="zh">语音识别</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Optional</span>
+                <span class="badge badge-muted" data-lang="zh">可选</span>
+              </td>
+              <td>
+                <span data-lang="en">Generates captions for recordings locally on your Mac.</span>
+                <span data-lang="zh">用于在本地为录屏或录音生成字幕文本。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">Accessibility</span>
+                <span data-lang="zh">辅助功能</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Optional</span>
+                <span class="badge badge-muted" data-lang="zh">可选</span>
+              </td>
+              <td>
+                <span data-lang="en">Supports auto-scroll during scrolling capture, window element inspection, and keystroke highlights.</span>
+                <span data-lang="zh">用于长截图自动滚动辅助、窗口界面元素识别与录屏按键高亮显示。</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span data-lang="en">User-Selected Files</span>
+                <span data-lang="zh">用户选定文件</span>
+              </td>
+              <td>
+                <span class="badge badge-muted" data-lang="en">Sandbox</span>
+                <span class="badge badge-muted" data-lang="zh">沙盒授权</span>
+              </td>
+              <td>
+                <span data-lang="en">Accesses only files and save folders you explicitly choose in macOS file dialogs.</span>
+                <span data-lang="zh">仅访问您通过系统文件选择器主动授权的保存目录或导入文件。</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">4. Optional User-Configured External Services</span>
+        <span data-lang="zh">4. 您主动配置的外部服务（可选）</span>
+      </h2>
+      <p data-lang="en">
+        By default, ShotCap makes no network requests with your captures. If you voluntarily configure your own cloud storage destination or third-party AI/translation endpoint and API key in Settings, ShotCap sends only the content you explicitly trigger directly from your Mac to that provider under your own credentials and that provider's privacy terms.
+      </p>
+      <p data-lang="zh">
+        默认情况下，ShotCap 不会将任何截图或文本发送到网络。仅当您主动在设置中填入个人云存储配置或第三方 AI / 翻译接口密钥并手动触发相关操作时，相应数据才会由您的 Mac 直接发送至您指定的服务商（适用该服务商的隐私条款），不会经过 ShotCap 开发者服务器。
+      </p>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">5. Data Storage, Retention &amp; Deletion</span>
+        <span data-lang="zh">5. 数据存储与删除</span>
+      </h2>
+      <p data-lang="en">
+        Capture history, desktop pins, preferences, and temporary media remain solely inside your Mac's App Sandbox container and the export folders you select. You can clear history items inside the app at any time or remove all app container data by uninstalling ShotCap.
+      </p>
+      <p data-lang="zh">
+        截图历史记录、桌面贴图、偏好设置与临时导出文件仅保存在您的 Mac 沙盒容器和您选择的导出目录中。您可以随时在应用内删除历史记录，或通过卸载应用清除本地沙盒数据。
+      </p>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">6. Children's Privacy &amp; Policy Updates</span>
+        <span data-lang="zh">6. 儿童隐私与政策更新</span>
+      </h2>
+      <p data-lang="en">
+        ShotCap does not knowingly collect personal information from children or any other users. If we update this Privacy Policy in a future release, the revised version and effective date will be published on this page.
+      </p>
+      <p data-lang="zh">
+        ShotCap 不会主动收集包括儿童在内的任何用户的个人信息。若未来版本对本隐私政策作出调整，我们将在此页面更新修订内容与生效日期。
+      </p>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">7. Contact Us</span>
+        <span data-lang="zh">7. 联系我们</span>
+      </h2>
+      <p data-lang="en">
+        If you have any questions about this Privacy Policy, please contact us at:
+        <a href="mailto:dorsal15pogo@icloud.com">dorsal15pogo@icloud.com</a>
+      </p>
+      <p data-lang="zh">
+        如果您对本隐私政策有任何疑问，请通过邮箱联系我们：
+        <a href="mailto:dorsal15pogo@icloud.com">dorsal15pogo@icloud.com</a>
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright &copy; 2026 ShotCap. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">概览</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("lang-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var next = document.documentElement.lang === "zh-Hans" ? "en" : "zh-Hans";
+        document.documentElement.lang = next;
+        try { localStorage.setItem("shotcap_site_lang", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>

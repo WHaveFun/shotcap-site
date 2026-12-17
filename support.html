@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — ShotCap</title>
+  <meta name="description" content="Get support, troubleshooting guides, and frequently asked questions for ShotCap on macOS.">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("shotcap_site_lang"); } catch (e) {}
+      var nav = (navigator.language || "").toLowerCase();
+      var lang = q === "zh" || q === "zh-Hans" ? "zh-Hans"
+        : q === "en" ? "en"
+        : saved === "zh-Hans" || saved === "en" ? saved
+        : (nav.indexOf("zh") === 0 ? "zh-Hans" : "en");
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShotCap</span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <a href="index.html">
+            <span data-lang="en">Overview</span>
+            <span data-lang="zh">概览</span>
+          </a>
+          <a class="active" href="support.html">
+            <span data-lang="en">Support</span>
+            <span data-lang="zh">技术支持</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang="en">Privacy</span>
+            <span data-lang="zh">隐私政策</span>
+          </a>
+        </div>
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch Language">
+          <span data-lang="en">中文</span>
+          <span data-lang="zh">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">
+        <span data-lang="en">macOS 15.0+ · Apple Silicon &amp; Intel</span>
+        <span data-lang="zh">系统要求：macOS 15.0+（Apple Silicon / Intel）</span>
+      </div>
+      <h1>
+        <span data-lang="en">ShotCap Support</span>
+        <span data-lang="zh">ShotCap 技术支持</span>
+      </h1>
+      <p class="lead" data-lang="en">
+        Find quick answers on permissions, Live Text OCR, desktop pins, screen recording, and shortcuts—or reach out directly for help.
+      </p>
+      <p class="lead" data-lang="zh">
+        快速了解权限设置、原地 Live Text OCR、桌面贴图、录屏 / GIF / Live Photo 与快捷键配置；如遇问题也欢迎直接邮件联系。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:dorsal15pogo@icloud.com?subject=ShotCap%20Support">
+          <span data-lang="en">Email Support</span>
+          <span data-lang="zh">发送邮件反馈</span>
+        </a>
+        <a class="btn" href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+      </div>
+    </section>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">Contact &amp; Bug Reports</span>
+        <span data-lang="zh">联系与问题反馈</span>
+      </h2>
+      <p data-lang="en">
+        Email:
+        <a href="mailto:dorsal15pogo@icloud.com">dorsal15pogo@icloud.com</a>
+      </p>
+      <p data-lang="zh">
+        支持邮箱：
+        <a href="mailto:dorsal15pogo@icloud.com">dorsal15pogo@icloud.com</a>
+      </p>
+      <p data-lang="en" style="margin-top: 10px; color: var(--text-muted);">
+        To help us resolve issues faster, please include:
+      </p>
+      <p data-lang="zh" style="margin-top: 10px; color: var(--text-muted);">
+        反馈问题时，建议附上以下信息以便快速定位：
+      </p>
+      <ul data-lang="en">
+        <li>Your macOS version (Apple menu &rarr; About This Mac).</li>
+        <li>Your ShotCap version (Settings &rarr; About).</li>
+        <li>Steps to reproduce and whether it occurs on a built-in or external display.</li>
+      </ul>
+      <ul data-lang="zh">
+        <li>您的 macOS 系统版本（左上角苹果菜单 &rarr; 关于本机）。</li>
+        <li>ShotCap 版本号（应用设置 &rarr; 关于）。</li>
+        <li>触发问题的操作步骤，以及是否连接了多台外接显示器。</li>
+      </ul>
+    </article>
+
+    <article class="section-card">
+      <h2>
+        <span data-lang="en">Frequently Asked Questions</span>
+        <span data-lang="zh">常见问题解答</span>
+      </h2>
+
+      <details open>
+        <summary>
+          <span data-lang="en">1. Screen Recording shows only the desktop wallpaper or prompts repeatedly</span>
+          <span data-lang="zh">1. 截图只拍到桌面壁纸，或系统反复提示授予录屏权限怎么办？</span>
+        </summary>
+        <p data-lang="en">
+          Open <strong>System Settings &rarr; Privacy &amp; Security &rarr; Screen &amp; System Audio Recording</strong> and ensure <strong>ShotCap</strong> is turned on. After a macOS or app update, macOS may require toggling the switch off and back on, then relaunching ShotCap.
+        </p>
+        <p data-lang="zh">
+          请打开<strong>系统设置 &rarr; 隐私与安全性 &rarr; 录屏与系统录音</strong>，确认已勾选 <strong>ShotCap</strong>。若升级系统或应用后仍异常，可先关闭该开关再重新打开，随后重启 ShotCap 即可恢复。
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span data-lang="en">2. Where are screenshots, recordings, and Live Photos saved?</span>
+          <span data-lang="zh">2. 截图、录屏和 Live Photo 默认保存在哪里？</span>
+        </summary>
+        <p data-lang="en">
+          You can choose your preferred export folder in <strong>Settings &rarr; General / Capture</strong>. Under macOS App Sandbox, simply select the folder once in the system dialog to grant persistent save access. You can also save Live Photos directly into Apple Photos.
+        </p>
+        <p data-lang="zh">
+          您可以在<strong>设置 &rarr; 通用 / 截图</strong>中自定义保存目录。由于应用运行在 macOS 沙盒中，首次通过系统文件夹选择器指定目录后即可持久写入；Live Photo 也支持直接导入系统「照片」图库。
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span data-lang="en">3. How does in-place Live Text OCR &amp; QR detection work?</span>
+          <span data-lang="zh">3. 如何使用原地 Live Text OCR 识字与二维码识别？</span>
+        </summary>
+        <p data-lang="en">
+          Trigger OCR capture (menu bar or shortcut) and select any region containing text or a QR code. ShotCap highlights detected text directly on screen—drag to copy specific lines, click Copy All, or click the QR pill to open links immediately. Everything runs offline via Apple Vision.
+        </p>
+        <p data-lang="zh">
+          通过菜单栏或快捷键触发 OCR 后框选屏幕区域，ShotCap 会在原画面直接高亮所有可识别文字，支持划选复制片段或一键复制全文；若画面中存在二维码，顶部工具条会优先提示打开链接或复制内容。全程基于 Apple Vision 离线执行。
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span data-lang="en">4. How do I pin images or text to the desktop and manage History?</span>
+          <span data-lang="zh">4. 如何将图片或文字固定到桌面（贴图）并管理历史记录？</span>
+        </summary>
+        <p data-lang="en">
+          Click the Pin button in the annotation toolbar (or press <kbd>&#8984;P</kbd> during capture, or <kbd>&#8997;P</kbd> from the clipboard) to float an image or text card above all windows. Hover to access opacity, zoom, OCR, re-annotation, and click-through lock. Open the floating History panel anytime to filter Screenshots, Videos, GIFs, Live Photos, and Pins.
+        </p>
+        <p data-lang="zh">
+          标注时点击图钉按钮（或按 <kbd>&#8984;P</kbd>；也可按 <kbd>&#8997;P</kbd> 将剪贴板图片/纯文本直接贴图）即可跨桌面置顶显示。鼠标悬停贴图或滚动滚轮可调节透明度与缩放，右键支持二次标注与 OCR。打开侧边历史面板即可按截图、视频、GIF、Live Photo 与贴图分类检索并一键重贴。
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span data-lang="en">5. How do I record GIFs, Live Photos, or system audio?</span>
+          <span data-lang="zh">5. 如何录制 GIF、Live Photo 或内录系统声音？</span>
+        </summary>
+        <p data-lang="en">
+          Choose Screen Recording from the ShotCap menu bar or shortcuts, select MP4, MOV, GIF, or Live Photo as the output mode, and optionally enable system audio, microphone, or keystroke highlights. For audio-only capture, launch the standalone Audio Recorder to export M4A or lossless WAV.
+        </p>
+        <p data-lang="zh">
+          在菜单栏或快捷方式中打开录屏，选择区域或窗口即可切换输出 MP4、MOV、GIF 或 Live Photo，并可按需开启系统声音内录、麦克风混音与按键高亮。仅需录音时，可使用独立录音悬浮条直接导出 M4A 或无损 WAV。
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span data-lang="en">6. Can I customize shortcuts or switch the app language?</span>
+          <span data-lang="zh">6. 可以自定义快捷键或切换界面语言吗？</span>
+        </summary>
+        <p data-lang="en">
+          Yes. Open <strong>Settings &rarr; Shortcuts</strong> to rebind any hotkey or switch shortcut presets, and open <strong>Settings &rarr; General</strong> to pick from 11 supported languages (including English, Simplified/Traditional Chinese, Japanese, Korean, Spanish, French, German, Russian, Vietnamese, and Hebrew).
+        </p>
+        <p data-lang="zh">
+          可以。在<strong>设置 &rarr; 快捷键</strong>中可自由修改所有全局热键或切换预设方案；在<strong>设置 &rarr; 通用</strong>中可在简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、俄语、越南语和希伯来语共 11 种语言间切换。
+        </p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright &copy; 2026 ShotCap. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">概览</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("lang-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var next = document.documentElement.lang === "zh-Hans" ? "en" : "zh-Hans";
+        document.documentElement.lang = next;
+        try { localStorage.setItem("shotcap_site_lang", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
